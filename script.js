@@ -1,4 +1,3 @@
-// Particle Background
 const canvas = document.getElementById('bgCanvas');
 const ctx = canvas.getContext('2d');
 canvas.width = window.innerWidth;
@@ -31,7 +30,7 @@ function animateParticles(){
 }
 animateParticles();
 
-// Fade-in animation on scroll
+
 const faders = document.querySelectorAll('.fade-in');
 const appearOnScroll = new IntersectionObserver((entries)=>{
     entries.forEach(entry=>{
